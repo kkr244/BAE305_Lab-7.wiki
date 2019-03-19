@@ -5,6 +5,7 @@ The purpose of this lab was to write a code that would allow our Redbot to follo
 # Materials 
 * Redbot that was built in a previous lab
 # Assembly Procedure
+To start we used codes we had written in a previous lab. We then modified them so that they would run together to have our Redbot follow the line and be able to turn around. 
 # Test Results 
 
 ![](http://i350.photobucket.com/albums/q405/kkr244/Lab%207_zpsqr0mtxve.jpg)
