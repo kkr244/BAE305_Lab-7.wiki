@@ -1,7 +1,9 @@
 # Lab 7-Sensor and Feedback Control
 # By: Kennedy Krieg, Payton Suellentrop, Courtney Conklin
 # Summary 
+The purpose of this lab was to write a code that would allow our Redbot to follow a black line, then turn around and return to it's original starting position. 
 # Materials 
+* Redbot that was built in a previous lab
 # Assembly Procedure
 # Test Results 
 
